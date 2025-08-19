@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-transform: none;
+    /* For firefox */
+    scrollbar-width:thin;
+    scrollbar-color: #0D6EFD #000000;
+} 
+a{
+  text-decoration: none;
+}
+::selection{
+  background-color:#0D6EFD;
+  color: white;
+}
+/* /////////////////////////////////////////////////////////////////////////////////////// */
+/* products */
+.products .cardContainer:hover{
+  transform: scale(1.08);
+  transition: transform 1s ease;
+}
+.navbar-collapse {
+  max-height: 70vh;  
+  overflow-y: auto;  
+}
+/* /////////////////////////////////////////////////////////////////////////////////////// */
+/* Sign Up page */
+.signUpA a:hover{
+  text-decoration: underline;
+}
+@media (max-width: 576px) {
+  
+}
